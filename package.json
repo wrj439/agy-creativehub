@@ -3,6 +3,10 @@
   "version": "1.4.0",
   "description": "Portable Antigravity creative studio plugin (agy-art-studio) bundling DrawAI, OpenMotion bridge, CPU VTracer, Aseprite/Pixel Art, GIF Factory, Code Animation 341, Image Search, Gemini Web, Google Flow, and ComfyUI.",
   "main": "servers/art-studio-mcp.mjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wrj439/agy-creativehub.git"
+  },
   "scripts": {
     "mcp": "node servers/art-studio-mcp.mjs",
     "sidecar": "node sidecars/studio/server.mjs"

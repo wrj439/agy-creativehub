@@ -26,11 +26,11 @@ Clone into the Antigravity plugins directory as `agy-art-studio` (or download th
 
 ```bash
 # Windows (PowerShell)
-git clone https://github.com/<USER>/agy-creativehub.git "$env:USERPROFILE\.gemini\config\plugins\agy-art-studio"
+git clone https://github.com/wrj439/agy-creativehub.git "$env:USERPROFILE\.gemini\config\plugins\agy-art-studio"
 pwsh -File "$env:USERPROFILE\.gemini\config\plugins\agy-art-studio\scripts\install-deps.ps1"
 
 # macOS / Linux
-git clone https://github.com/<USER>/agy-creativehub.git ~/.gemini/config/plugins/agy-art-studio
+git clone https://github.com/wrj439/agy-creativehub.git ~/.gemini/config/plugins/agy-art-studio
 bash ~/.gemini/config/plugins/agy-art-studio/scripts/install-deps.sh
 ```
 
