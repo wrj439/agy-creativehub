@@ -1,0 +1,58 @@
+{
+  "version": 13,
+  "presetName": "原图与裁下边分支对比",
+  "nodes": [
+    {
+      "id": "copy",
+      "type": "copyBranch",
+      "params": {
+        "copyOutCount": 2
+      },
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "crop",
+      "type": "crop",
+      "params": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 2
+      },
+      "x": 300,
+      "y": 250
+    },
+    {
+      "id": "stitch",
+      "type": "simpleStitchVertical",
+      "params": {
+        "stitchMode": 1,
+        "stitchSlotCount": 2
+      },
+      "x": 600,
+      "y": 0
+    }
+  ],
+  "edges": [
+    {
+      "id": "copy-stitch",
+      "source": "copy",
+      "target": "stitch",
+      "sourcePort": "out1",
+      "targetPort": "in1"
+    },
+    {
+      "id": "copy-crop",
+      "source": "copy",
+      "target": "crop",
+      "sourcePort": "out2"
+    },
+    {
+      "id": "crop-stitch",
+      "source": "crop",
+      "target": "stitch",
+      "targetPort": "in2"
+    }
+  ]
+}

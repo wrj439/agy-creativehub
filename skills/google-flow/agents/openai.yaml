@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Flow & Flow Music"
+  short_description: "Generate videos, images, and music using Google AI Ultra web quotas with dry-run protection"
+  default_prompt: "Check Google Flow readiness and prepare a dry-run video prompt."

@@ -1,0 +1,60 @@
+{
+  "version": 13,
+  "presetName": "黑白双背景抠图",
+  "nodes": [
+    {
+      "id": "black",
+      "type": "workflowInputImage",
+      "params": {
+        "imageIndex": 1
+      },
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "white",
+      "type": "workflowInputImage",
+      "params": {
+        "imageIndex": 2
+      },
+      "x": 0,
+      "y": 250
+    },
+    {
+      "id": "matte",
+      "type": "matteDoubleBackground",
+      "params": {
+        "tolerance": 70,
+        "edgeContrast": 53
+      },
+      "x": 300,
+      "y": 0
+    },
+    {
+      "id": "repair",
+      "type": "mattePostRepair",
+      "params": {},
+      "x": 600,
+      "y": 0
+    }
+  ],
+  "edges": [
+    {
+      "id": "black-matte",
+      "source": "black",
+      "target": "matte",
+      "targetPort": "inA"
+    },
+    {
+      "id": "white-matte",
+      "source": "white",
+      "target": "matte",
+      "targetPort": "inB"
+    },
+    {
+      "id": "matte-repair",
+      "source": "matte",
+      "target": "repair"
+    }
+  ]
+}

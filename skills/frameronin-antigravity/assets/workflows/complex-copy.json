@@ -1,0 +1,55 @@
+{
+  "version": 13,
+  "presetName": "选区多目标复制示例",
+  "nodes": [
+    {
+      "id": "copy",
+      "type": "complexRegionCopy",
+      "params": {
+        "regionOffsetX": 32,
+        "regionOffsetY": 0,
+        "clearTargetFirst": 0
+      },
+      "x": 0,
+      "y": 0,
+      "complexSelection": {
+        "referenceWidth": 128,
+        "referenceHeight": 128,
+        "contours": [
+          {
+            "operation": "add",
+            "points": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 16,
+                "y": 0
+              },
+              {
+                "x": 16,
+                "y": 16
+              },
+              {
+                "x": 0,
+                "y": 16
+              }
+            ]
+          }
+        ]
+      },
+      "copyOffsets": [
+        {
+          "x": 32,
+          "y": 0
+        },
+        {
+          "x": 64,
+          "y": 32
+        }
+      ]
+    }
+  ],
+  "edges": []
+}

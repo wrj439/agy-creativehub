@@ -1,0 +1,78 @@
+{
+  "version": 13,
+  "presetName": "两张图独立处理",
+  "nodes": [
+    {
+      "id": "a",
+      "type": "workflowInputImage",
+      "params": {
+        "imageIndex": 1
+      },
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "resize",
+      "type": "resize",
+      "params": {
+        "w": 64,
+        "h": 64,
+        "keepAspect": 1,
+        "pixelated": 1
+      },
+      "x": 300,
+      "y": 0
+    },
+    {
+      "id": "b",
+      "type": "workflowInputImage",
+      "params": {
+        "imageIndex": 2
+      },
+      "x": 0,
+      "y": 250
+    },
+    {
+      "id": "pad",
+      "type": "padExpand",
+      "params": {
+        "padTop": 2,
+        "padRight": 2,
+        "padBottom": 2,
+        "padLeft": 2
+      },
+      "x": 300,
+      "y": 250
+    }
+  ],
+  "edges": [
+    {
+      "id": "a-resize",
+      "source": "a",
+      "target": "resize"
+    },
+    {
+      "id": "b-pad",
+      "source": "b",
+      "target": "pad"
+    }
+  ],
+  "groups": [
+    {
+      "id": "first",
+      "name": "图1缩放",
+      "nodeIds": [
+        "a",
+        "resize"
+      ]
+    },
+    {
+      "id": "second",
+      "name": "图2扩边",
+      "nodeIds": [
+        "b",
+        "pad"
+      ]
+    }
+  ]
+}

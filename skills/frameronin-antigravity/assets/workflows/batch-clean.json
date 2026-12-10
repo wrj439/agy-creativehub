@@ -1,0 +1,50 @@
+{
+  "version": 13,
+  "presetName": "批量去背缩放量化",
+  "nodes": [
+    {
+      "id": "matte",
+      "type": "matteContiguous",
+      "params": {
+        "tolerance": 10,
+        "feather": 0
+      },
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "resize",
+      "type": "resize",
+      "params": {
+        "w": 128,
+        "h": 128,
+        "keepAspect": 1,
+        "pixelated": 1
+      },
+      "x": 300,
+      "y": 0
+    },
+    {
+      "id": "quantize",
+      "type": "colorQuantize",
+      "params": {
+        "qColors": 32,
+        "qDelta": 2
+      },
+      "x": 600,
+      "y": 0
+    }
+  ],
+  "edges": [
+    {
+      "id": "matte-resize",
+      "source": "matte",
+      "target": "resize"
+    },
+    {
+      "id": "resize-quantize",
+      "source": "resize",
+      "target": "quantize"
+    }
+  ]
+}

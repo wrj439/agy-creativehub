@@ -1,0 +1,58 @@
+[
+  {
+    "token": "##待机",
+    "name": "待机",
+    "hint": "保持当前姿态，轻微呼吸待机",
+    "duration": "one-half-seconds",
+    "frames": 36
+  },
+  {
+    "token": "##自转多项8",
+    "name": "自转多向（八方向）",
+    "hint": "站立转身一圈，保持镜头和角色中心稳定",
+    "duration": "two-seconds",
+    "frames": 54
+  },
+  {
+    "token": "##迈步转身8",
+    "name": "迈步转身（八方向）",
+    "hint": "交替换脚推动转身，区分正面、侧面和背面",
+    "duration": "two-seconds",
+    "frames": 54
+  },
+  {
+    "token": "##双足行走",
+    "name": "双足行走",
+    "hint": "承重、抬脚、落地、换重心的连续步态",
+    "duration": "one-half-seconds",
+    "frames": 36
+  },
+  {
+    "token": "##双足奔跑",
+    "name": "双足奔跑",
+    "hint": "交替蹬地、短暂腾空与对侧摆臂的原地跑步循环",
+    "duration": "one-half-seconds",
+    "frames": 36
+  },
+  {
+    "token": "##重步行走",
+    "name": "重步行走",
+    "hint": "适合大型角色，强调踩实、压缩与回弹",
+    "duration": "one-half-seconds",
+    "frames": 36
+  },
+  {
+    "token": "##原地冲刺",
+    "name": "原地冲刺",
+    "hint": "大跨步快跑，角色在画面中的位置不前移",
+    "duration": "one-half-seconds",
+    "frames": 36
+  },
+  {
+    "token": "##多足爬行",
+    "name": "多足爬行",
+    "hint": "适合多足生物，支撑腿与摆动腿交替",
+    "duration": "one-half-seconds",
+    "frames": 36
+  }
+]

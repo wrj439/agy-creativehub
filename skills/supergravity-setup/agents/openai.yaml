@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supergravity Setup & Doctor"
+  short_description: "Diagnose Chrome CDP, Google AI Ultra sign-in, helper binaries, and multi-agent registration"
+  default_prompt: "Run supergravity doctor and tell me what needs setup or sign-in."

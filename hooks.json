@@ -1,0 +1,11 @@
+{
+  "art-studio-media-sync": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./hooks/media-archive-sync.cjs",
+        "timeout": 5
+      }
+    ]
+  }
+}

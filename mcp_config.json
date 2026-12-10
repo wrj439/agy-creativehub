@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "agy-art-studio": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/servers/art-studio-mcp.mjs"
+      ],
+      "env": {
+        "AGY_ART_STUDIO_ROOT": "${PLUGIN_ROOT}",
+        "AGY_ART_STUDIO_DATA": "${PLUGIN_DATA}"
+      }
+    },
+    "agy-art-studio-openmotion": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/servers/openmotion-mcp-launcher.mjs"
+      ],
+      "env": {
+        "AGY_ART_STUDIO_ROOT": "${PLUGIN_ROOT}",
+        "AGY_ART_STUDIO_DATA": "${PLUGIN_DATA}",
+        "PORT": "4173"
+      }
+    }
+  }
+}

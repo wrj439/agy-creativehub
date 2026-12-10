@@ -1,0 +1,41 @@
+{
+  "version": 13,
+  "presetName": "API 文生图接缩放",
+  "nodes": [
+    {
+      "id": "generate",
+      "type": "apiImageGenerate",
+      "params": {},
+      "x": 100,
+      "y": 100,
+      "apiImage": {
+        "model": "nano-banana-2",
+        "imageSize": "1K",
+        "aspectRatio": "auto",
+        "prompt": "",
+        "onePromptPerLine": false,
+        "imageToImage": false,
+        "referenceMode": "upload"
+      }
+    },
+    {
+      "id": "resize",
+      "type": "resize",
+      "params": {
+        "w": 256,
+        "h": 256,
+        "keepAspect": 1,
+        "pixelated": 1
+      },
+      "x": 560,
+      "y": 100
+    }
+  ],
+  "edges": [
+    {
+      "id": "generate-resize",
+      "source": "generate",
+      "target": "resize"
+    }
+  ]
+}

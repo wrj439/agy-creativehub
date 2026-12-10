@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Colab Pro+"
+  short_description: "Run cloud GPU/TPU Python workloads on Colab Pro+ with automatic runtime cleanup"
+  default_prompt: "Run a quick GPU availability check on Google Colab Pro+ and confirm 0 active sessions remain afterward."

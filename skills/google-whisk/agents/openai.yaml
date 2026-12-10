@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Whisk & Animate"
+  short_description: "Remix Subject/Scene/Style images and animate clips via Google Whisk web quota"
+  default_prompt: "Inspect Google Whisk readiness and prepare a dry-run image remix."

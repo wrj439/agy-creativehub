@@ -1,0 +1,4 @@
+{
+  "root": "../../vendor/code-anim-styles",
+  "note": "Bundled portable 341 code-animation style library. Resolution order: --root > env FY_STYLE_LIBRARY_ROOT > this root (relative to skill directory)."
+}

@@ -1,0 +1,55 @@
+{
+  "version": 13,
+  "presetName": "API 上游连线图生图",
+  "nodes": [
+    {
+      "id": "input",
+      "type": "workflowInputImage",
+      "params": {
+        "imageIndex": 1
+      },
+      "x": 100,
+      "y": 100
+    },
+    {
+      "id": "resize",
+      "type": "resize",
+      "params": {
+        "w": 512,
+        "h": 512,
+        "keepAspect": 1,
+        "pixelated": 1
+      },
+      "x": 320,
+      "y": 100
+    },
+    {
+      "id": "generate",
+      "type": "apiImageGenerate",
+      "params": {},
+      "x": 700,
+      "y": 100,
+      "apiImage": {
+        "model": "nano-banana-2",
+        "imageSize": "1K",
+        "aspectRatio": "auto",
+        "prompt": "",
+        "onePromptPerLine": false,
+        "imageToImage": true,
+        "referenceMode": "connection"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "input-resize",
+      "source": "input",
+      "target": "resize"
+    },
+    {
+      "id": "resize-generate",
+      "source": "resize",
+      "target": "generate"
+    }
+  ]
+}

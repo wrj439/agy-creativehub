@@ -1,0 +1,12 @@
+{
+  "name": "agy-art-studio",
+  "displayName": "综合艺术创作工作室（DrawAI · OpenMotion · 矢量 · 像素/Aseprite · 搜图 · 俯仰代码动画 · Gemini · Flow · ComfyUI）",
+  "version": "1.4.0-portable",
+  "description": "Portable self-contained creative studio plugin bundling DrawAI (AI-assisted vector/architecture/MG motion canvas, 124 Shotcraft recipes & Remotion pipeline), fy-code-animation v1.0.0 + 341 Code Animation style library, dsh-paint (CPU VTracer), pure-JS Aseprite Pixel Canvas & Blueprints, handwritten-pixel-art quantization & critique, gif-factory, unified image search & reverse lookup, OpenMotion Studio bridge, Gemini Web, Google Flow, and ComfyUI workflows.",
+  "disabled": false,
+  "suggestedPrompts": [
+    "在 DrawAI 画布生成架构图或分镜，并用 motion-planner 校验动效计划与镜头卡",
+    "打开综合艺术创作工作室的 JS 像素画布/蓝图对精灵图进行编辑、1px 描边并导出 .aseprite",
+    "使用俯仰代码动画 (fy-code-animation) 配合 341 风格库制作代码动画任务卡与分镜"
+  ]
+}

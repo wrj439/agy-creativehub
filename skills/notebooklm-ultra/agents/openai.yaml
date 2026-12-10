@@ -1,0 +1,4 @@
+interface:
+  display_name: "NotebookLM Ultra"
+  short_description: "Citation-grounded Q&A, source ingestion, research, and Studio artifact downloads via NotebookLM"
+  default_prompt: "Check NotebookLM authentication status and list my notebooks."

@@ -1,0 +1,29 @@
+{
+  "version": 13,
+  "presetName": "四格重排与水平翻转",
+  "nodes": [
+    {
+      "id": "grid",
+      "type": "customGridRearrange",
+      "params": {
+        "splitCols": 2,
+        "splitRows": 2,
+        "outRows": 2,
+        "outCols": 2
+      },
+      "x": 0,
+      "y": 0,
+      "rearrangeGrid": [
+        [
+          1,
+          -2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    }
+  ],
+  "edges": []
+}

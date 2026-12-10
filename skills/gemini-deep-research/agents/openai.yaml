@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gemini Web Deep Research"
+  short_description: "Run Gemini web Deep Research reports and export cited Markdown locally"
+  default_prompt: "Check Gemini Web readiness and prepare a dry-run Deep Research query."

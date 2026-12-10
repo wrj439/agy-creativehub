@@ -1,0 +1,369 @@
+{
+  "_note": "中文/罗马字 → booru 词表。imgsearch.mjs 的 tag 反查层读这个文件；缺项自己加，不用改代码。characters 里 e621 / danbooru 分家写，因为两个站的命名规则不同（e621 用 名字_(作品)，danbooru 常用 名字_the_半兽 之类）。",
+  "_howto": "characters: 中文名 → {e621, danbooru, series, aliases[]}. series: 作品名 → 英文作品 tag. terms: 通用词 → booru tag. ignore: 搜索时直接丢弃的词. webJunk: 网页源里命中这些标题/域名的结果降权（攻略/视频/下载页）。",
+  "version": 3,
+  "characters": {
+    "布莱泽": {
+      "e621": "blaidd_(elden_ring)",
+      "danbooru": "blaidd_the_half-wolf",
+      "series": "elden ring",
+      "aliases": [
+        "半狼",
+        "狼哥",
+        "布拉泽"
+      ]
+    },
+    "半狼": {
+      "e621": "blaidd_(elden_ring)",
+      "danbooru": "blaidd_the_half-wolf",
+      "series": "elden ring"
+    },
+    "狼哥": {
+      "e621": "blaidd_(elden_ring)",
+      "danbooru": "blaidd_the_half-wolf",
+      "series": "elden ring"
+    },
+    "瑟濂": {
+      "e621": "sellen_(elden_ring)",
+      "danbooru": "sellen_(elden_ring)",
+      "series": "elden ring"
+    },
+    "拉妮": {
+      "e621": "ranni_the_witch",
+      "danbooru": "ranni_(elden_ring)",
+      "series": "elden ring"
+    },
+    "玛莲妮亚": {
+      "e621": "melenia_(elden_ring)",
+      "danbooru": "malenia_(elden_ring)",
+      "series": "elden ring"
+    },
+    "初音未来": {
+      "e621": "hatsune_miku",
+      "danbooru": "hatsune_miku",
+      "series": "vocaloid"
+    },
+    "阿米娅": {
+      "e621": "amiya_(arknights)",
+      "danbooru": "amiya_(arknights)",
+      "series": "arknights"
+    },
+    "玛恩纳": {
+      "e621": "mlynar_nearl",
+      "danbooru": "mlynar_(arknights)",
+      "series": "arknights"
+    },
+    "御坂美琴": {
+      "e621": "misaka_mikoto",
+      "danbooru": "misaka_mikoto",
+      "series": "toaru majutsu no index",
+      "aliases": [
+        "炮姐",
+        "美琴",
+        "超电磁炮"
+      ]
+    },
+    "炮姐": {
+      "e621": "misaka_mikoto",
+      "danbooru": "misaka_mikoto",
+      "series": "toaru majutsu no index"
+    },
+    "白井黑子": {
+      "e621": "shirai_kuroko",
+      "danbooru": "shirai_kuroko",
+      "series": "toaru majutsu no index",
+      "aliases": [
+        "黑子"
+      ]
+    },
+    "上条当麻": {
+      "e621": "kamijou_touma",
+      "danbooru": "kamijou_touma",
+      "series": "toaru majutsu no index"
+    },
+    "一方通行": {
+      "e621": "accelerator_(toaru_majutsu_no_index)",
+      "danbooru": "accelerator_(toaru_majutsu_no_index)",
+      "series": "toaru majutsu no index"
+    },
+    "食蜂操祈": {
+      "e621": "shokuhou_misaki",
+      "danbooru": "shokuhou_misaki",
+      "series": "toaru majutsu no index"
+    },
+    "初音": {
+      "e621": "hatsune_miku",
+      "danbooru": "hatsune_miku",
+      "series": "vocaloid"
+    },
+    "雷姆": {
+      "e621": "rem_(re:zero)",
+      "danbooru": "rem_(re:zero)",
+      "series": "re:zero kara hajimeru isekai seikatsu"
+    },
+    "拉姆": {
+      "e621": "ram_(re:zero)",
+      "danbooru": "ram_(re:zero)",
+      "series": "re:zero kara hajimeru isekai seikatsu"
+    },
+    "艾米莉娅": {
+      "e621": "emilia_(re:zero)",
+      "danbooru": "emilia_(re:zero)",
+      "series": "re:zero kara hajimeru isekai seikatsu"
+    },
+    "明日香": {
+      "e621": "souryuu_asuka_langley",
+      "danbooru": "souryuu_asuka_langley",
+      "series": "neon genesis evangelion",
+      "aliases": [
+        "惣流明日香"
+      ]
+    },
+    "绫波丽": {
+      "e621": "ayanami_rei",
+      "danbooru": "ayanami_rei",
+      "series": "neon genesis evangelion"
+    },
+    "芙莉莲": {
+      "e621": "fern_(sousou_no_frieren)",
+      "danbooru": "frieren_(sousou_no_frieren)",
+      "series": "sousou no frieren"
+    },
+    "阿尼亚": {
+      "e621": "anya_forger",
+      "danbooru": "anya_(spy_x_family)",
+      "series": "spy x family",
+      "aliases": [
+        "阿尼娅"
+      ]
+    },
+    "约尔": {
+      "e621": "yor_forger",
+      "danbooru": "yor_(spy_x_family)",
+      "series": "spy x family"
+    },
+    "玛奇玛": {
+      "e621": "makima_(chainsaw_man)",
+      "danbooru": "makima_(chainsaw_man)",
+      "series": "chainsaw man"
+    },
+    "帕瓦": {
+      "e621": "power_(chainsaw_man)",
+      "danbooru": "power_(chainsaw_man)",
+      "series": "chainsaw man"
+    },
+    "甘雨": {
+      "e621": "ganyu_(genshin_impact)",
+      "danbooru": "ganyu_(genshin_impact)",
+      "series": "genshin impact"
+    },
+    "雷电将军": {
+      "e621": "raiden_shogun",
+      "danbooru": "raiden_shogun",
+      "series": "genshin impact",
+      "aliases": [
+        "雷神",
+        "影"
+      ]
+    },
+    "胡桃": {
+      "e621": "hu_tao_(genshin_impact)",
+      "danbooru": "hu_tao_(genshin_impact)",
+      "series": "genshin impact"
+    },
+    "刻晴": {
+      "e621": "keqing_(genshin_impact)",
+      "danbooru": "keqing_(genshin_impact)",
+      "series": "genshin impact"
+    },
+    "神里绫华": {
+      "e621": "kamisato_ayaka",
+      "danbooru": "kamisato_ayaka",
+      "series": "genshin impact"
+    },
+    "可莉": {
+      "e621": "klee_(genshin_impact)",
+      "danbooru": "klee_(genshin_impact)",
+      "series": "genshin impact"
+    },
+    "2b": {
+      "e621": "2b_(nier:automata)",
+      "danbooru": "2b_(nier:automata)",
+      "series": "nier:automata"
+    },
+    "蒂法": {
+      "e621": "tifa_lockhart",
+      "danbooru": "tifa_lockhart",
+      "series": "final fantasy vii"
+    },
+    "爱丽丝": {
+      "e621": "aerith_gainsborough",
+      "danbooru": "aerith_gainsborough",
+      "series": "final fantasy vii"
+    },
+    "四宫辉夜": {
+      "e621": "shinomiya_kaguya",
+      "danbooru": "shinomiya_kaguya",
+      "series": "kaguya-sama wa kokurasetai"
+    },
+    "凯尔希": {
+      "e621": "kal'tsit_(arknights)",
+      "danbooru": "kal'tsit_(arknights)",
+      "series": "arknights"
+    },
+    "煌": {
+      "e621": "blaze_(arknights)",
+      "danbooru": "blaze_(arknights)",
+      "series": "arknights"
+    }
+  },
+  "series": {
+    "艾尔登法环": "elden ring",
+    "老头环": "elden ring",
+    "黑暗之魂": "dark souls",
+    "只狼": "sekiro",
+    "血源": "bloodborne",
+    "原神": "genshin impact",
+    "崩坏": "honkai",
+    "明日方舟": "arknights",
+    "东京放课后召唤师": "tokyo afterschool summoners",
+    "最终幻想": "final fantasy",
+    "魔兽世界": "world of warcraft",
+    "博德之门": "baldur's gate",
+    "赛博朋克": "cyberpunk",
+    "英雄联盟": "league of legends",
+    "我的世界": "minecraft",
+    "传说之下": "undertale",
+    "疯狂动物城": "zootopia",
+    "守望先锋": "overwatch",
+    "剑风传奇": "berserk",
+    "塞尔达": "the legend of zelda",
+    "魔法禁书目录": "toaru majutsu no index",
+    "某科学的超电磁炮": "toaru kagaku no railgun",
+    "超电磁炮": "toaru kagaku no railgun",
+    "re零": "re:zero kara hajimeru isekai seikatsu",
+    "从零开始的异世界生活": "re:zero kara hajimeru isekai seikatsu",
+    "新世纪福音战士": "neon genesis evangelion",
+    "eva": "neon genesis evangelion",
+    "葬送的芙莉莲": "sousou no frieren",
+    "间谍过家家": "spy x family",
+    "电锯人": "chainsaw man",
+    "尼尔机械纪元": "nier:automata",
+    "最终幻想7": "final fantasy vii",
+    "辉夜大小姐想让我告白": "kaguya-sama wa kokurasetai"
+  },
+  "terms": {
+    "兽人": "anthro",
+    "福瑞": "anthro",
+    "兽": "anthro",
+    "兽人男": "muscular_anthro",
+    "狼": "wolf",
+    "狼人": "werewolf",
+    "犬": "canine",
+    "狗": "dog",
+    "狐": "fox",
+    "狐狸": "fox",
+    "猫": "cat",
+    "虎": "tiger",
+    "狮": "lion",
+    "熊": "bear",
+    "兔": "rabbit",
+    "鹿": "deer",
+    "马": "horse",
+    "牛": "bovine",
+    "羊": "sheep",
+    "鲨": "shark",
+    "鳄鱼": "crocodile",
+    "蜥蜴": "lizard",
+    "鼠": "mouse",
+    "豹": "leopard",
+    "龙": "dragon",
+    "龙人": "dragon",
+    "男": "male",
+    "女": "female",
+    "男性": "male",
+    "女性": "female",
+    "肌肉": "muscular",
+    "肌肉男": "muscular_male",
+    "裸": "nude",
+    "全裸": "completely_nude",
+    "骑士": "knight",
+    "战士": "warrior",
+    "法师": "mage",
+    "王子": "prince",
+    "国王": "king",
+    "士兵": "soldier",
+    "猎人": "hunter",
+    "盗贼": "rogue",
+    "牧师": "priest",
+    "恶魔": "demon",
+    "天使": "angel",
+    "机械": "robot",
+    "机甲": "mecha",
+    "剑": "sword",
+    "大剑": "greatsword",
+    "披风": "cape",
+    "铠甲": "armor",
+    "盔甲": "armor",
+    "头盔": "helmet",
+    "角": "horn",
+    "尾巴": "tail",
+    "尖耳": "pointy_ears",
+    "伤疤": "scar",
+    "立绘": "official_art",
+    "插画": "illustration",
+    "壁纸": "wallpaper",
+    "高清": "highres",
+    "同人": "fanart",
+    "设定图": "concept_art",
+    "全身": "full_body",
+    "半身": "portrait",
+    "对魔铠": "mecha",
+    "驱动铠": "mecha",
+    "aaa": "mecha"
+  },
+  "ignore": [
+    "的",
+    "图",
+    "图片",
+    "照片",
+    "一张",
+    "找",
+    "搜",
+    "帮我",
+    "来个",
+    "参考图",
+    "素材"
+  ],
+  "webJunk": [
+    "攻略",
+    "支线",
+    "流程",
+    "玩法",
+    "解说",
+    "实况",
+    "通关",
+    "剧情",
+    "位置",
+    "获得",
+    "怎么",
+    "视频",
+    "直播",
+    "教程",
+    "下载",
+    "破解",
+    "汉化",
+    "修改器",
+    "地图",
+    "百科",
+    "游民星空",
+    "3dm",
+    "17173",
+    "游侠网",
+    "bilibili.com/video",
+    "baike.baidu.com",
+    "zhihu.com/question",
+    "tieba.baidu.com"
+  ],
+  "_changelog": "中文/罗马字 → booru 通用词表"
+}
